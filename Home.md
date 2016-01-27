@@ -12,7 +12,7 @@
 **3.Function execute($stmt)----->**
           Executem la sentència $stmt.
                   
-                   **function execute($stmt){ **
+                    **function execute($stmt){ **
 		       **$this->$stmt->execute();**
 		    **}**
 
@@ -22,7 +22,23 @@
 
 **5.Function single()----->**
 
-         
+**6.Function rowcont()----->**
+
+**7.Function lastInsertId()----->**
+            Retorna l'ultim ID com a string.
+             **return $this->db->lastInsertId();**
+
+**8.Function beginTransaction()----->**
+              **$this->$db->beginTransaction();**
+
+**9.Function endTransaction()----->**
+              **$this->$db->commit();**
+
+**10.Function cancelTransaction()----->**
+              **$this->db->rollBack();**
+
+**11.Function debugDumpParams()----->**
+              **$this->stmt->debugDumpParams(); **     
 
 			
          
