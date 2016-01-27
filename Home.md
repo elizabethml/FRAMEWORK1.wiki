@@ -1,6 +1,6 @@
 # Welcome to the FRAMEWORK1 wiki!
 
-**1.##Function query($query)----->**
+**1.#Function query($query)----->#**
          
 
 **2.##Function bind($param,$value,$type=NULL)----->**
