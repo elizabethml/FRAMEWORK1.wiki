@@ -28,19 +28,17 @@
             Retorna l'ultim ID com a string.
                **return $this->db->lastInsertId();**
 
-**8.Function beginTransaction()----->**
+**8.Function beginTransaction()----->** Inicialitzem la transacció.
               **$this->$db->beginTransaction();**
 
-**9.Function endTransaction()----->**
+**9.Function endTransaction()----->**Per acabar una transacció utilitizarem el codi següent:
               **$this->$db->commit();**
 
-**10.Function cancelTransaction()----->**
+**10.Function cancelTransaction()----->**Revertirà tots els canvis de la base de dades i retornarà la connexió a la manera ' autocommit '.Utilitzarem el rollback() per cancelar la transacció.
               **$this->db->rollBack();**
 
-**11.Function debugDumpParams()----->**
-                     **$this->stmt->debugDumpParams(); **
-                  
-                    **function execute($stmt){ **
+**11.Function debugDumpParams()----->** Realitzarem un return per depurar sentències preaparades.  
+                    
 		       **$this->stmt->debugDumpParams(); **
 
 			
