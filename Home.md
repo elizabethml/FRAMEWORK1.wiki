@@ -38,9 +38,7 @@
               **$this->db->rollBack();**
 
 **11.Function debugDumpParams()----->**
-              **$this->stmt->debugDumpParams(); **     
-
-                     **$this->stmt->fetchAll(PDO::FETCH_ASSOC);**
+                     **$this->stmt->debugDumpParams(); **
 
 			
          
