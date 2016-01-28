@@ -35,9 +35,8 @@
 **10.Function cancelTransaction()----->**Revertirà tots els canvis de la base de dades i retornarà la connexió a la manera ' autocommit '.Utilitzarem el rollback() per cancelar la transacció.
               **$this->db->rollBack();**
 
-**11.Function debugDumpParams()----->** Realitzarem un return per depurar sentències preaparades.  
-                    
-		       **$this->stmt->debugDumpParams(); **
+**11.Function debugDumpParams()----->** Realitzarem un return per depurar sentències preaparades.                    
+		       $this->stmt->debugDumpParams(); 
 
 			
          
