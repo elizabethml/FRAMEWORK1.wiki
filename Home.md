@@ -18,7 +18,7 @@
 **4.Function resultset()----->**
           De la sentència que hem executat ($stmt) n'extreu un array de resultats.
     
-                     **$this->stmt->fetchAll(PDO::FETCH_ASSOC);**
+                     $this->stmt->fetchAll(PDO::FETCH_ASSOC);
 
 **5.Function single()----->**Retorna el valor de fileres afectades però amb una única incidència.
 **6.Function rowcont()----->**Retorna el valor de fileres afectades després d'un INSERT, UPDATE o DELETE*
@@ -27,7 +27,7 @@
                **return $this->db->lastInsertId();**
 
 **8.Function beginTransaction()----->** Inicialitzem la transacció.
-              **$this->$db->beginTransaction();**
+         $this->$db->beginTransaction();
 
 **9.Function endTransaction()----->**Per acabar una transacció utilitizarem el codi següent:
               **$this->$db->commit();**
