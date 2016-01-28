@@ -1,7 +1,6 @@
 # Welcome to the FRAMEWORK1 wiki!
 
-**1.Function query($query)----->**
-         
+**1.Function query($query)----->** Prepara una sentència per la seva execució i retorna una sentència.
 
 **2.Function bind($param,$value,$type=NULL)----->**
          En aquesta funció el que fem es que depenent del tipus de valor li assignem la constant PDO
@@ -40,6 +39,8 @@
 
 **11.Function debugDumpParams()----->**
               **$this->stmt->debugDumpParams(); **     
+
+                     **$this->stmt->fetchAll(PDO::FETCH_ASSOC);**
 
 			
          
