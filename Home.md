@@ -27,7 +27,7 @@
 
 **7.Function lastInsertId()----->**
             Retorna l'ultim ID com a string.
-             **return $this->db->lastInsertId();**
+            **return $this->db->lastInsertId();**
 
 **8.Function beginTransaction()----->**
               **$this->$db->beginTransaction();**
