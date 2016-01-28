@@ -18,7 +18,8 @@
 
 **4.Function resultset()----->**
           De la sentència que hem executat ($stmt) n'extreu un array de resultats.
-                   **$this->stmt->fetchAll(PDO::FETCH_ASSOC);**
+    
+                     **$this->stmt->fetchAll(PDO::FETCH_ASSOC);**
 
 **5.Function single()----->**
 
