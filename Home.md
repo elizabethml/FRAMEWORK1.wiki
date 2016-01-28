@@ -10,14 +10,12 @@
 
 **3.Function execute($stmt)----->**
           Executem la sentència $stmt.
-                  
                     function execute($stmt){ 
 		       $this->$stmt->execute();
 		    }
 
 **4.Function resultset()----->**
           De la sentència que hem executat ($stmt) n'extreu un array de resultats.
-    
                      $this->stmt->fetchAll(PDO::FETCH_ASSOC);
 
 **5.Function single()----->**Retorna el valor de fileres afectades però amb una única incidència.
@@ -36,7 +34,7 @@
               **$this->db->rollBack();**
 
 **11.Function debugDumpParams()----->** Realitzarem un return per depurar sentències preaparades.                    
-		       $this->stmt->debugDumpParams(); 
+	      **$this->stmt->debugDumpParams();**
 
 			
          
