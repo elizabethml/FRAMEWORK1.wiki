@@ -11,9 +11,9 @@
 **3.Function execute($stmt)----->**
           Executem la sentència $stmt.
                   
-                    **function execute($stmt){ **
-		       **$this->$stmt->execute();**
-		    **}**
+                    function execute($stmt){ 
+		       $this->$stmt->execute();
+		    }
 
 **4.Function resultset()----->**
           De la sentència que hem executat ($stmt) n'extreu un array de resultats.
