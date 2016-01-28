@@ -19,7 +19,9 @@
                      $this->stmt->fetchAll(PDO::FETCH_ASSOC);
 
 **5.Function single()----->**Retorna el valor de fileres afectades però amb una única incidència.
+
 **6.Function rowcont()----->**Retorna el valor de fileres afectades després d'un INSERT, UPDATE o DELETE*
+
 **7.Function lastInsertId()----->**
             Retorna l'ultim ID com a string.
                **return $this->db->lastInsertId();**
