@@ -39,6 +39,9 @@
 
 **11.Function debugDumpParams()----->**
                      **$this->stmt->debugDumpParams(); **
+                  
+                    **function execute($stmt){ **
+		       **$this->stmt->debugDumpParams(); **
 
 			
          
